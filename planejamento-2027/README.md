@@ -24,6 +24,7 @@ Tipos: **Novo** · **Reescrita** · **Evolução** · **Estudo** (ver `CLAUDE.md
 
 | Estudo | Pergunta a responder | Bloqueia | Link |
 |---|---|---|---|
+| Infraestrutura Azure e custo por rampa | Quanto custa operar de 100 a 1 milhão de UCs e qual tier do Azure SQL usar | Proposta comercial do BEN Retail; validação com a Infra antes do CTO | [../estudos/infra-azure-custos-rampa.md](../estudos/infra-azure-custos-rampa.md) |
 
 ## Capacidade e equipe
 
